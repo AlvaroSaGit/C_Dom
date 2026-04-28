@@ -1,0 +1,16 @@
+/* centra todo el bloque en el medio de la pagina */
+.container {
+    width: 300px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+/* separa un poco los textos para que no se peguen */
+.grupo {
+    margin-bottom: 15px;
+}
+
+/* un pequeño espacio arriba del resultado */
+.resultado {
+    margin-top: 20px;
+}

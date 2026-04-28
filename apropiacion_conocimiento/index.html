@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>registro de datos</h1>
+        
+        <form id="registro-form">
+            <div class="grupo">
+                <label>nombres:</label>
+                <input type="text" id="nombre" placeholder="escribe tus nombres" required>
+            </div>
+
+            <div class="grupo">
+                <label>apellidos:</label>
+                <input type="text" id="apellido" placeholder="escribe tus apellidos" required>
+            </div>
+
+            <button type="submit" class="btn-print">
+                imprimir en pantalla
+            </button>
+        </form>
+
+        <div id="resultado-impresion" class="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
